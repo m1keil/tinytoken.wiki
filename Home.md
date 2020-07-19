@@ -1,9 +1,3 @@
-# TOC
-1. Configure GSuite
-1. Configure AWS IAM
-1. Configure AWS CLI
-
-
 ## Configure GSuite
 1. Open [Developer's Console](https://console.developers.google.com/)
 1. Create a new project
